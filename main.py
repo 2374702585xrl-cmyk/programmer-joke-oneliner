@@ -11,4 +11,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# Entry for the make.fun bounty: The One-Liner Room: Funniest Programmer Joke
+# Entry for the make.fun bounty: The One-Liner Room: Funniest Programmer Joke (final)
